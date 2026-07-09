@@ -1,0 +1,23 @@
+theme: jekyll-theme-minimal
+title: Ajay Kumar - Backend Developer Portfolio
+description: 8+ years of backend development experience
+url: https://ajay-kumar202.github.io
+repository: ajay-kumar202/my-portfolio
+author: Ajay Kumar
+email: your.email@example.com
+
+# GitHub Pages configuration
+github:
+  pages_health_check:
+    disabled: false
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
